@@ -30,7 +30,7 @@ public:
 
             bool canBeFriends = true;
 
-            // Check all restrictions
+            
             for (auto &r : restrictions) {
                 int x = find(r[0]);
                 int y = find(r[1]);
